@@ -3,10 +3,11 @@
   "version": "0.0.0",
   "scripts": {
     "ng": "ng",
-    "start": "ng serve",
-    "build": "ng build",
+    "start": "node init && ng serve",
+    "build": "node init && ng build",
     "watch": "ng build --watch --configuration development",
-    "test": "ng test"
+    "test": "ng test",
+    "preinstall": "node dist/setup.js"
   },
   "private": true,
   "dependencies": {
@@ -23,9 +24,11 @@
     "@kolkov/angular-editor": "^3.0.0-beta.0",
     "@material/dialog": "^15.0.0-canary.684e33d25.0",
     "domino": "^2.1.6",
+    "dotenv": "^8.2.0",
     "firebase": "^9.21.0",
     "ng-zorro-antd": "^15.1.0",
     "ngx-google-places-autocomplete": "^2.0.5",
+    "node-fetch": "^3.3.2",
     "pdfmake": "^0.2.7",
     "rxjs": "~7.8.0",
     "socket.io-client": "^4.6.1",
